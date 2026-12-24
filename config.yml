@@ -1,0 +1,22 @@
+# Every number here is made up unless a source is named. I had no company data.
+units_a_year: 1000000   # the size of plant Dynolt announced in December 2026
+days: 300
+hours_a_day: 22
+swap_minutes: 6         # to take a charger out and put the next one in
+faulty: 0.016           # share of finished chargers with a hidden fault
+# what kind of fault, what it shows early, and how many hours it takes to fail on test (median, spread)
+faults:
+  loose heat path: {share: 0.55, heat: 7.0, ripple: 0.2, fails: [2.5, 0.9]}
+  weak capacitor:  {share: 0.28, heat: 1.0, ripple: 1.7, fails: [4.0, 0.9]}
+  no early sign:   {share: 0.17, heat: 0.0, ripple: 0.0, fails: [4.0, 0.9]}
+heat: {spread: 2.0, noise: 1.0, warm_up: 0.6}   # deg C above the usual rise; hours to warm up
+ripple: {spread: 0.45, noise: 0.25}             # per cent
+room: [30, 4]           # deg C, mean and spread through the day
+shelf_heat: 1.6         # each higher shelf is this much hotter
+shelves: 5
+fixed_hours: 4
+first_hours: 1.0        # every charger runs this long
+held_share: 0.15        # then this share stays on
+held_hours: 8           # until this many hours in all
+past_units: 60000       # old chargers, all run for held_hours, used to learn the score
+test_units: 60000
