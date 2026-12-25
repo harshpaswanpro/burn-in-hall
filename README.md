@@ -4,7 +4,11 @@ A new EV charger runs at full load before it ships, so that early faults show up
 
 **[Open the hall](https://harshpaswanpro.github.io/burn-in-hall/)**
 
-![A test hall with half its racks empty. Orange chargers are kept on longer.](assets/hall.png)
+![A rack of chargers through a thermal camera. Higher shelves glow warmer.](assets/thermal.jpg)
+
+Twenty chargers have run for an hour. Read them with a thermal camera and a meter, keep three on test, and see which bad ones got out.
+
+![The whole hall with 317 of 640 places in use.](assets/hall.jpg)
 
 ## Why this problem
 
@@ -32,7 +36,7 @@ Average of 60,000 simulated chargers, for a plant making 10 lakh a year:
 - `src/burnin/model.py` makes the chargers. About 1.6% have a hidden fault: a loose heat path, a weak capacitor, or a fault with no early sign. Each takes its own time to fail on test.
 - The score is a logistic regression on case heat, output ripple, shelf and room heat after one hour. It learned from 60,000 older chargers that all had the eight-hour test. It only knows which of those failed on test, as a plant would.
 - The cut-off comes from the older chargers too, so nothing is decided with knowledge of the future.
-- `web/` runs the same model in the browser. A test checks that it matches Python.
+- `web/` runs the same model in the browser, in a 3D test hall made in code with three.js (`racks.js`). A test checks that it matches Python.
 
 ```
 pip install -e ".[dev]"
