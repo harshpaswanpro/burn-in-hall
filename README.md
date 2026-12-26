@@ -1,5 +1,7 @@
 # Burn-in hall
 
+> **Which chargers should stay on test?** Keeping the riskiest 15% on test uses half the places and lets fewer faults out.
+
 A new EV charger runs at full load before it ships, so that early faults show up in the plant and not at a customer. When output grows from lakhs to a million a year, that test needs a lot of space. This project asks which chargers need the long test, and lets you watch the answer in a 3D test hall.
 
 **[Open the hall](https://harshpaswanpro.github.io/burn-in-hall/)**
