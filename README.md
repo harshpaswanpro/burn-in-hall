@@ -50,3 +50,5 @@ npm install && npm run build
 Every charger, fault, temperature and time is made up (`config.yml`). I had no company data, so the numbers compare rules and do not forecast savings. In the model, the same kinds of fault appear in the old and new chargers, which real plants cannot count on. A real trial would keep the full test for everyone at first, and only record what the score would have done. Burn-in does not replace safety tests or certification.
 
 A practice project by Harsh Paswan. Not connected to any company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
